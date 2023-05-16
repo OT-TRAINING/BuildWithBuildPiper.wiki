@@ -27,9 +27,8 @@
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0bf8007f-bfe1-4670-9703-c3af9a4ca1f9)
 
-**If all above steps completed for you then you are good to start with the Lab:**
+## If all above steps completed for you then you are good to start with the Lab:
 
-## Links of LABs
 * **LAB1:** [Micro-Service-Setup]
   * **LAB1a:** [DB-Setup]
   * **LAB1b:** [Frontend App Setup]
