@@ -55,7 +55,7 @@ It means that we will be having 2 docker images those we have to build & deploy 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b1df12af-0140-43f8-a912-9a700152f103)
 
-* ** Fill the required details for `Source Details` section and click on Continue.**
+* **Fill the required details for `Source Details` section and click on Continue.**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5a353359-d566-42f7-93ea-d25bf4e74522)
 
@@ -72,7 +72,7 @@ It means that we will be having 2 docker images those we have to build & deploy 
 
 * **Fill the required details for CI Details section and click on Continue.**
 
-  * **Language: Other **      #As this service is for MySQL DB
+  * **Language: Other       #As this service is for MySQL DB**
   * **CI Scope: NO**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1431d5eb-f8fd-4fc4-bce5-f25a2bb88c1e)
