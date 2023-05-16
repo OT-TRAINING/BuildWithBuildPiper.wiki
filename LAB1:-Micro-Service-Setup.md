@@ -23,13 +23,13 @@ It means that we will be having 2 docker images those we have to build & deploy 
 ## Service Creation for Dev Database
 
 
-> **As a first step In our Application Section , We need to go to the Services Section and click on `Ceate Service` button.**
+* **As a first step In our Application Section , We need to go to the Services Section and click on `Ceate Service` button.**
 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/177b92a9-2f30-4f95-9518-1c6e1c7cf5b9)
 
 
-> **Choose the Service Name that you want to have and click on Save & Continue.**
+*  **Choose the Service Name that you want to have and click on Save & Continue.**
 
 
 * Name of Your Service should be `backend-db`
@@ -59,13 +59,13 @@ Fill the required details for `Source Details` section and click on Continue.
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5a353359-d566-42f7-93ea-d25bf4e74522)
 
-GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git
-Repo Credentials: <NOT REQUIRED>
+* GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git
+  * Repo Credentials: <NOT REQUIRED>
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dc968b38-4004-47b8-8072-25d2da28b64a)
 
-Dockerfile Path: ./Dockerfile.mysql
-Image Name: backend-db/dev/dev   # This name will come automatically .
+* Dockerfile Path: ./Dockerfile.mysql
+  * Image Name: backend-db/dev/dev   # This name will come automatically .
 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0032c9e5-98b8-4c0a-ae71-260077fe7f6b)
