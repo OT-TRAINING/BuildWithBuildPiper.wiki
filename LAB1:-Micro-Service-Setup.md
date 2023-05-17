@@ -2,17 +2,17 @@
 
 Different Sections of this LAB
 
-* [Service Creation for Dev Database]()
+* [Service Creation for Dev Database](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#service-creation-for-dev-database)
 
-  * [Build Configuration for Dev Database]()
+  * [Build Configuration for Dev Database](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#build-image-configuration-for-dev-database)
 
-  * [Deploy Configuration for Dev Database]()
+  * [Deploy Configuration for Dev Database](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#deploy-image-configuration-for-dev-database)
 
-* [Service Creation for Dev Frontend Application UI]()
+* [Service Creation for Dev Frontend Application UI](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#service-creation-for-dev-frontend-application-ui)
 
-  * [Build Configuration for Dev Frontend Application UI]()
+  * [Build Configuration for Dev Frontend Application UI](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#build-image-configuration-for-dev-frontend-application-ui)
 
-  * [Deploy Configuration for Dev Frontend Application UI]()
+  * [Deploy Configuration for Dev Frontend Application UI](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup#deploy-image-configuration-for-dev-frontend-application)
 
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
