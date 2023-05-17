@@ -374,7 +374,6 @@ Leave other values as default
 
 Fill the Required Details for `Configuration & Secrets` Section and click on `Continue`.
 
-```
 We will we entering value from our ComfigMap this time. And for this click on `Define From ConfigMap`
 Select ConfigMap: Choose the configMap application-properties.
 Volume Mount Path: /etc/app/config
@@ -385,9 +384,9 @@ Leave other values as default
 
 Fill the Required Details for `Env variables` Section and click on `Continue`.
 
-```
-We will we defining runtime environment variable.
 
+We will we defining runtime environment variable.
+```
 Choose "Define Raw Key Value Pairs" 
 Key: SPRING_CONFIG_LOCATION
 Value: /etc/app/config/
@@ -398,41 +397,33 @@ Leave all values as default
 
 Fill the Required Details for `Node And Service Affinity` Section and click on `Continue`.
 
-```
 Leave all values as default
-```
+
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/3a420cd2-6672-4feb-929f-fd56e253ae09)
 
 
 Fill the Required Details for `Tolerations And Priorities` Section and click on `Continue`.
 
-```
 Leave all values as default
-```
+
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e86ae2b1-d6b8-4839-894d-fe0c53917a62)
 
 
 Fill the Required Details for `Liveness/Readiness` Section and click on `Continue`.
 
-```
 Leave all values as default
-```
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dffd8ccf-25c5-47c1-997e-10b58d0ec4a3)
 
 Fill the Required Details for `Lables/Annotations` Section and click on `Continue`.
 
-```
 Leave all values as default
-```
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dffd8ccf-25c5-47c1-997e-10b58d0ec4a3)
 
 Fill the Required Details for `Hooks` Section and click on `Submit`.
 
-```
 Leave all values as default
-```
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1f34ca11-0815-4de3-b746-603d56ee694e)
 
