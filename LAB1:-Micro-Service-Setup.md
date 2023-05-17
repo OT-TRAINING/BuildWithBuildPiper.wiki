@@ -101,7 +101,7 @@ It means that we will be having 2 docker images those we have to build & deploy 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/f8dbd389-9772-48de-8a1c-777a767d1942)
 
-* **Scroll down and Click on `Build#1`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
+* **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/30ff33a6-ffec-4c86-a1fd-b4e16981e950)
 
@@ -111,7 +111,7 @@ It means that we will be having 2 docker images those we have to build & deploy 
 
 ## Deploy Image Configuration for Dev Database:
 
-* **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your last tab for BuildPiper-UI section.**
+* **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0194d76c-d48b-4d94-9158-372b814f8b7f)
