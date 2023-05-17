@@ -2,8 +2,8 @@
 
 **Different Sections of this LAB**
 
-*  [Default HPA]()
-*  [Time Based HPA]()
+*  [Default HPA](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup#default-hpa)
+*  [Time Based HPA](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup#time-based-hpa)
 
 ## Default HPA
 
