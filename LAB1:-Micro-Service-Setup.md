@@ -325,7 +325,7 @@ After that click on `Trigger Build` button to run the build job for Application 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1fb63f72-c4be-42ea-bceb-131eacab4b38)
 
-## Deploy Image Configuration for Dev Database:
+## Deploy Image Configuration for Frontend Application:
 
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your last tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
