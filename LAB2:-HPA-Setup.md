@@ -5,9 +5,9 @@
 *  [Default HPA](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup#default-hpa)
 *  [Time Based HPA](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup#time-based-hpa)
 
-## Default HPA
-
 ## Let's Start 
+
+## Default HPA
 
 ```
 First we need to click on `frontend-app Service` under `Services` section at Buildpiper Home Page.
