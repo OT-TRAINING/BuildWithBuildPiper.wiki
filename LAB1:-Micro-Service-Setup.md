@@ -8,11 +8,11 @@ Different Sections of this LAB
 
   * [Deploy Configuration for Dev Database]()
 
-* [Service Creation for Frontend Application UI]()
+* [Service Creation for Dev Frontend Application UI]()
 
-  * [Build Configuration for Frontend Application UI]()
+  * [Build Configuration for Dev Frontend Application UI]()
 
-  * [Deploy Configuration for Dev Application UI]()
+  * [Deploy Configuration for Dev Frontend Application UI]()
 
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
@@ -217,13 +217,13 @@ It means that we will be having 2 docker images those we have to build & deploy 
 
 ***
 
-## Service Creation for Frontend Application UI
+## Service Creation for Dev Frontend Application UI
 
 Click on `Home: Dashboard` icon on left corner of your screen
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/fd459018-30e4-4668-b905-aa8bc1ce2c6d)
 
-Now it's time when we have to setup another Service for our `Frontend Application UI` as well.
+Now it's time when we have to setup another Service for our Dev `Frontend Application UI` as well.
 
 We will be performing same steps as we performed for `Database Service` setup except this time we will be using `ConfigMap`.
 
@@ -260,7 +260,7 @@ It's time when we can start working with `Configure Build` part.
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/70700f27-1d97-48a0-bb78-8a8233fa4a60)
 
 
-### BUILD Image Configuration for frontend Application UI
+### BUILD Image Configuration for Dev Frontend Application UI
 
 Scroll down and Click on `Configure Build` button that is placed on center.
 
@@ -325,7 +325,7 @@ After that click on `Trigger Build` button to run the build job for Application 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1fb63f72-c4be-42ea-bceb-131eacab4b38)
 
-## Deploy Image Configuration for Frontend Application:
+## Deploy Image Configuration for Dev Frontend Application:
 
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your last tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
