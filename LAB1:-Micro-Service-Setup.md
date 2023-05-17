@@ -60,7 +60,7 @@ It means that we will be having 2 docker images those we have to build & deploy 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5a353359-d566-42f7-93ea-d25bf4e74522)
 
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
-  * **Repo Credentials: <NOT REQUIRED>**
+  * **Build Context: **
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dc968b38-4004-47b8-8072-25d2da28b64a)
 
