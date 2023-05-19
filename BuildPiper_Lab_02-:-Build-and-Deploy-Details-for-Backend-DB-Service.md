@@ -124,7 +124,7 @@
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
 
-  * **Leave all values as default.** For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
+  * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/3be9118d-b4ae-48d8-85ac-28f7d4f91930)
 
