@@ -14,7 +14,7 @@
 * Create a file in your system and name it as `<your-team-name-application.properties>`. And paste the below content : 
 
 ```bash
-spring.datasource.url=jdbc:mysql://{your-team-name}-backend-db-dev-dev:3306/springbootdb 
+spring.datasource.url=jdbc:mysql://{your-team-name}-backend-db-dev-dev:3306/springbootdb. 
 spring.datasource.username=admin
 spring.datasource.password=admin123
 spring.jpa.hibernate.ddl-auto=update
