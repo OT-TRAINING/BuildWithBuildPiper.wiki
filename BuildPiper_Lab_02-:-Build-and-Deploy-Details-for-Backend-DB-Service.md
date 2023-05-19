@@ -87,23 +87,20 @@
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
 
-* Service Name: <your-team-namebackend-db-dev-dev>              # This name will come automatically 
-* Image Name: <your-team-name-backend-backend-db/dev/dev>       # This name will come automatically
-* Deployment Name: <your-team-name-backend-db-dev-dev>          # This name will come automatically
-* Desired Replica Count: 1                                      # This name will come automatically
+* Service Name: your-team-namebackend-db-dev-dev              # This name will come automatically 
+* Image Name: your-team-name-backend-backend-db/dev/dev       # This name will come automatically
+* Deployment Name: your-team-name-backend-db-dev-dev          # This name will come automatically
+* Desired Replica Count: 1                                    # This name will come automatically
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b880ad41-9cfb-4a48-98f4-17e983a1815d)
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/11-svc.png)
 
 * **Scroll down in this page and click on `Add Access level`.**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/30e9a723-27aa-4b24-a02a-7aba7fdd345c)
-
 * Ingress Type: Choosing it as Private as it is Database
 * Port: 3306
 * Name: tcp
 * **Then click on Update button**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e1b5557a-e0c8-44fe-8cfb-e34eac549057)
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/12-svc.png)
 
 * **Then click on Continue button.**
 
@@ -161,16 +158,18 @@
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/05c008b8-acbb-419b-b71a-5c4b7a3097a9)
 
-* **Now our Job is created for Deploy Docker Image.**
+* Now our Service Configs are completed to deploy Backend-DB Service 
 
 * **Let's deploy the image now to our cluster**
   * **Click on deploy icon.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/9a0b0ac2-2521-4d5e-9c0b-7ada3785e129)
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/13-svc.png)
 
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5c22f67e-3e31-46fe-8ea3-3a16ca10f80d)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/14-svc.png)
+
 
 * **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
 
@@ -181,242 +180,3 @@
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b124de5e-3e7a-41d6-b847-fc4ae3be4261)
 
 ***
-
-## Service Creation for Dev Frontend Application UI
-
-Click on `Home: Dashboard` icon on left corner of your screen
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/fd459018-30e4-4668-b905-aa8bc1ce2c6d)
-
-Now it's time when we have to setup another Service for our Dev `Frontend Application UI` as well.
-
-We will be performing same steps as we performed for `Database Service` setup except this time we will be using `ConfigMap`.
-
-**Let's Start again and this time try it creating without following the steps mentioned here**
-
-Click on 3 dots as highlighted in below image
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/a545abc7-314e-4a24-b23f-5d0b990c8d8f)
-
-Click on `Add Service`  
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/d555ce4d-4974-419e-bf43-0971fbd552ee)
-
-Choose the Service Name that you want to have and click on Save & Continue.
-
-```
-Name of Your Service: frontend-app
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/741e55c5-0878-4637-842a-997d77cfa69b)
-
-Now Select `Environment` and `User Group Access` that you want to give to the service and click on `Save & Continue`.
-
-```
-Environment: dev
-User Role Group: DEV
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e56a1abf-078f-42f4-97e0-f81453d33c54)
-
-
-Now you are at Service Home Page where you can choose all the steps you want to perform on this service.
-
-It's time when we can start working with `Configure Build` part.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/70700f27-1d97-48a0-bb78-8a8233fa4a60)
-
-
-### BUILD Image Configuration for Dev Frontend Application UI
-
-Scroll down and Click on `Configure Build` button that is placed on center.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/52ab8fff-6bb4-4c11-9185-f0db3b498067)
-
-Fill the required details for `Source Details` section. 
-
-```
-GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git
-Repo Credentials: <NOT REQUIRED>
-Click on LOAD BRANCHES and choose the "main" branch.
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/28f7a44d-aad8-47f1-aa96-c297aa7f6136)
-
-Scroll down and fill these details and and click on `Continue` button.
-```
-Build Context: .
-Dockerfile Path: Dockerfile
-Image Name: frontend-app/dev/dev   # This name will come automatically 
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/75f25400-5477-48b4-a4cc-27f829230deb)
-
-Fill the required details for `CI Details` section and click on `Continue`.
-
-```
-Language: JAVA
-CI Scope: NO
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/318aac2f-4391-4526-bfe2-5b34fe6f25c6)
-
-Fill the required details for `Env Variable` section and click on `Continue`.
-
-```
-We are leaving it default for now by setting it to no
-```
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/c89c58d0-e213-4df1-8ea8-35767c090ad4)
-
-
-Fill the required details for `Hooks` section and click on `Submit`.
-
-```
-We are leaving it default for now by setting it to no
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/7c359e02-43e3-4dc8-ab1b-3c8268563a83)
-
-Now your job is ready for building the Image.
-
-Now Click on `Build Icon` as highlighted in below image
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dc10704c-5f44-403a-b43c-9be0f51125e4)
-
-After that click on `Trigger Build` button to run the build job for Application service.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/696de033-e31a-44cf-b829-f4d3c572d973)
-
-* **Scroll down and Click on `Build#1`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e667ff32-e49d-4f38-833a-6ca4fb004ae5)
-
-* **As we saw that our Build Job completed successfully, Now we can move to create the Job for Deploy docker image.**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1fb63f72-c4be-42ea-bceb-131eacab4b38)
-
-## Deploy Image Configuration for Dev Frontend Application:
-
-* **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So return to your last tab for BuildPiper-UI section.**
-  * **Scroll down and click on `DEPLOY DETAILS`**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1db41f55-9b23-4026-9a91-498463932479)
-
-* **Click on Continue button as shown in below image**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/2a6cb4a8-ae92-474d-9a85-9d05b6c9175a)
-
-
-Fill the Required Details for `Access Level` Section and click on `Continue`.
-
-```
-Service Name: frontend-app-dev-dev              # This name will come automatically 
-Image Name: frontend-app/dev/dev                # This name will come automatically
-Deployment Name: frontend-app-dev-dev           # This name will come automatically
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/67bdab5a-7456-4717-b897-de607291b679)
-
-Scroll down and click on Access level. Fill these details and click on `ADD` button. then click on `Continue` button.
-```
-Ingress Type: Choosing it as Public as we want this application to be public
-Select Ingress: Public-Ingress
-URL: buildwithbuildpiper-frontend.com
-Name: frontend-app
-Expose Path: /
-Port: 8080
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/a4b2c1b4-13a5-4c89-be77-6eba297e9063)
-
-Fill the Required Details for `Request Quota` Section and click on `Continue`.
-
-```
-We will be updating values for Memory and CPU Quota.
-Request Memory Quota: 500
-Request CPU Quota: 500
-
-Updating the LIMIT QUOTA as well this time.
-Limit Memory Quota: 1000
-Limit CPU Quota: 1000
-
-Leave other values as default
-````
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5313bc5a-ef5c-4ad5-8bd8-fd80de719430)
-
-Fill the Required Details for `Configuration & Secrets` Section and click on `Continue`.
-
-We will we entering value from our ComfigMap this time. And for this click on `Define From ConfigMap`
-Select ConfigMap: Choose the configMap application-properties.
-Volume Mount Path: /etc/app/config
-
-Leave other values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/48a16f51-5b6c-4dff-b925-0f210aaee94a)
-
-Fill the Required Details for `Env variables` Section and click on `Continue`.
-
-
-We will we defining runtime environment variable.
-```
-Choose "Define Raw Key Value Pairs" 
-Key: SPRING_CONFIG_LOCATION
-Value: /etc/app/config/
-
-Leave all values as default
-```
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/091fbc73-e70e-4b4d-b1e2-89c4b4f00204)
-
-Fill the Required Details for `Node And Service Affinity` Section and click on `Continue`.
-
-Leave all values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/3a420cd2-6672-4feb-929f-fd56e253ae09)
-
-
-Fill the Required Details for `Tolerations And Priorities` Section and click on `Continue`.
-
-Leave all values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e86ae2b1-d6b8-4839-894d-fe0c53917a62)
-
-
-Fill the Required Details for `Liveness/Readiness` Section and click on `Continue`.
-
-Leave all values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dffd8ccf-25c5-47c1-997e-10b58d0ec4a3)
-
-Fill the Required Details for `Lables/Annotations` Section and click on `Continue`.
-
-Leave all values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/dffd8ccf-25c5-47c1-997e-10b58d0ec4a3)
-
-Fill the Required Details for `Hooks` Section and click on `Submit`.
-
-Leave all values as default
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1f34ca11-0815-4de3-b746-603d56ee694e)
-
-Now our Job is created for Deploy Docker Image.
-
-Let's deploy the image now to our cluster.
-
-Click on `Deploy Icon` as shown in image. -> Choose the `Image Tag` -> Click on `Deploy`.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e5f5b15f-9775-4d3c-be20-168a50c71226)
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/4e5b53b0-fd81-447c-b58f-d6d5f23613a6)
-
-* **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/8d6e5cbb-3cb6-476a-aae2-e022f9bc5c35)
-
-Logs tab
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/50bfd98e-0847-4fff-ab92-db38b2c775d7)
-
-Return back to your previous tab and click on refresh icon as shown in image.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/5233ae7d-7bcf-4a53-ab3a-f9a8122659d0)
-
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/9dfdcefb-7d92-4bb6-a7b3-20df29d08d70)
-
-We have successfully deployed our UI of application.
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/9939c96d-8ad5-491a-ac7f-50fa3c3c205e)
