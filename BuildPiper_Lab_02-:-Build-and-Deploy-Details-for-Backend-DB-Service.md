@@ -1,4 +1,19 @@
-## BUILD Image Configuration for Dev Database:
+**In this section of the lab, we'll be starting with configuring Build and Deploy Details.**
+
+* Build Details of Backend-DB service
+* Deploy details of Backend-DB service
+* Deploy Backend-DB service on K8s Cluster
+* Validate deployment of Backend-DB service
+
+## Before You Begin
+
+### Prerequisites 
+
+* Backend-DB Service
+
+## Step 1
+
+### Build Image Configuration for Backend-DB Service:
 
 *  **It's time when we can start working with `Configure Build` part.**
 
@@ -10,7 +25,6 @@
 
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
   * **Branch: Main**
-  * **Build Context: **
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/6-svc.png)
 
@@ -38,13 +52,14 @@
 
 * **Now your job is ready for building the Image.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/49df31be-be8f-4914-802c-f0a3cb8e38ed)
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/9-svc.png)
 
 * **Now Click on `Build` icon.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/e002cf58-1e0f-4f23-8f8e-00d84798e611)
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/10-svc.png)
 
-* **Now click on `Trigger Build` button to build job for Databse.**
+
+* **Now click on `Trigger Build` button to build job for Backend-DB Service.**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/f8dbd389-9772-48de-8a1c-777a767d1942)
 
@@ -56,7 +71,10 @@
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/28ec31f8-c7c1-44fb-9ac6-7905de2c87d9)
 
-## Deploy Image Configuration for Dev Database:
+
+## Step 2
+
+### Deploy Details Configuration for Backend-DB Service:
 
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
@@ -69,10 +87,10 @@
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
 
-* Service Name: backend-db-dev-dev              # This name will come automatically 
-* Image Name: backend-db/dev/dev                # This name will come automatically
-* Deployment Name: backend-db-dev-dev           # This name will come automatically
-* Desired Replica Count: 1                      # This name will come automatically
+* Service Name: <your-team-namebackend-db-dev-dev>              # This name will come automatically 
+* Image Name: <your-team-name-backend-backend-db/dev/dev>       # This name will come automatically
+* Deployment Name: <your-team-name-backend-db-dev-dev>          # This name will come automatically
+* Desired Replica Count: 1                                      # This name will come automatically
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b880ad41-9cfb-4a48-98f4-17e983a1815d)
 
@@ -402,54 +420,3 @@ Return back to your previous tab and click on refresh icon as shown in image.
 We have successfully deployed our UI of application.
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/9939c96d-8ad5-491a-ac7f-50fa3c3c205e)
-
-
-# Thank You
-
-# Happy Learning
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
