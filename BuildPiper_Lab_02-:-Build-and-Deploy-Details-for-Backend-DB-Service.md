@@ -29,7 +29,7 @@
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/6-svc.png)
 
 * **Build Context: .**
-* **Please Enter Docker File Path with respect to build context: Dockerfile.mysql**
+* **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
 * **Image Name: Leave that as default value # This name will come automatically .**
 
 
