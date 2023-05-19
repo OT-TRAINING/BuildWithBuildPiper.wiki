@@ -1,7 +1,5 @@
 # BuildPiper Workshop
 ## Links of LABs
-* **LAB1:** [Micro-Service-Setup](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup)
-* **LAB2:** [HPA Setup](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup)
 
 
 **Feel Free to ask any question if anything is not clear in these LAB**
@@ -24,9 +22,6 @@
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0bf8007f-bfe1-4670-9703-c3af9a4ca1f9)
 
 ## If all above steps completed for you then you are good to start with the Lab:
-
-* **LAB1:** [Micro-Service-Setup](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB1:-Micro-Service-Setup)
-* **LAB2:** [HPA Setup](https://github.com/OT-TRAINING/BuildWithBuildPiper/wiki/LAB2:-HPA-Setup)
 
 **Feel Free to ask any question if anything is not clear in these LAB**
 
