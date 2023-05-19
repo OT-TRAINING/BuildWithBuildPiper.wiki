@@ -112,13 +112,13 @@
 * Request Memory Quota: 500
 * Request CPU Quota: 500
 
-* Leave other values as default
+* Leave other values as default. For more information [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setresource) 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/ff1f9545-8c91-4030-934a-2b37d7fcb8ff)
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
-  * **Leave all values as default**
+  * **Leave all values as default.** For more information [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/secrets&config)
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/77e6128f-240d-4260-9ecb-6beec6c54c7f)
 
@@ -130,7 +130,7 @@
 
 * **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
 
-  * **Leave all values as default**
+  * **Leave all values as default.** For more information [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/affinity) 
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/68516e59-fa1d-4aab-b0c1-d85b6027e4ee)
 
@@ -142,19 +142,19 @@
 
 * **Fill the Required Details for Liveness/Readiness Section and click on Continue.**
 
-  * **Leave all values as default**
+  * **Leave all values as default.** For more information [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setliveness)
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1b9a9e93-a05c-43ac-9d7c-a6488bce0877)
 
 * **Fill the Required Details for Lables/Annotations Section and click on Continue.**
 
-  * **Leave all values as default**
+  * **Leave all values as default.** For more information [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/labels)
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/c8721c1e-b7a8-401f-9144-eee56f619e16)
 
 * **Fill the Required Details for Hooks Section and click on Submit.**
 
-  * **Leave all values as default**
+  * **Leave all values as default.** For more information [Click Here](buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/preposthooks)
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/05c008b8-acbb-419b-b71a-5c4b7a3097a9)
 
