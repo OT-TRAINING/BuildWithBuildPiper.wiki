@@ -97,7 +97,7 @@
 * **Scroll down in this page and click on `Add Access level`.**
 * Ingress Type: Choosing it as Private as it is Database
 * Port: 3306
-* Name: tcp
+* Name: sql-port
 * **Then click on Update button**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/12-svc.png)
@@ -170,13 +170,23 @@
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/14-svc.png)
 
-
 * **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/35027ba2-0517-4476-8c04-fb9275cf9c52)
 
-* **Return to your old tab and see we have successfully deployed our MySQL database.**
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/15-svc.png)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/16-svc.png)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/17-svc.png)
+
+
+* **Return to your old tab and see we have successfully deployed our Backend-DB Service.**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b124de5e-3e7a-41d6-b847-fc4ae3be4261)
 
 ***
+
+`Fantastic Team, We hope everyone has successfully completed the deployment of Backend-DB Service, now lets move to the next part of onboarding our Frontend Service.`
