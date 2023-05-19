@@ -6,7 +6,18 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 
 # Lets' Begin
 
-# Backend Service for Dev Environment
+**In this section of the lab, we'll onboard the Backend-DB Service.**
+
+* Onboard the Backend-DB service under your team-application
+
+## Before You Begin
+
+### Prerequisites 
+
+* Your-Team-Application
+* Environments
+
+### Step 1
 
 * **As a first step In our Application Section , We need to go to the Services Section and click on `Create Service` button.**
 
