@@ -109,11 +109,12 @@
 
 * **Then click on Continue button.**
 
- **Fill the Required Details for Request Quota Section and click on Continue.**
-
-* We will be updating values for Memory and CPU Quota.
-* Request Memory Quota: 1500
-* Request CPU Quota: 1500
+* **Fill the Required Details for Request Quota Section and click on Continue.**
+     * We will be updating values for Memory and CPU Quota.
+     * Request Memory Quota: 1500
+     * Request CPU Quota: 1500
+     * Limit Memory Quota: 1000
+     * Limit CPU Quota: 1000
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
