@@ -75,7 +75,8 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retrun to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/33.png)
+
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
 
@@ -84,7 +85,8 @@ Img
 * Deployment Name: your-team-name-frontend-app-dev-dev           # This name will come automatically
 * Desired Replica Count: 1                                       # This name will come automatically
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/34.png)
+
 
 * **Scroll down in this page and click on `Add Access level`.**
 ```bash
@@ -96,11 +98,14 @@ Img
 * Port: 8080
 * Target Port : 8080
 ```
-Img
+
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/36.png)
+
 
 * **Then click on Update button**
 
-IMg
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/35.png)
+
 
 * **Then click on Continue button.**
 
@@ -114,17 +119,18 @@ IMg
 
   * **Select Define from ConfigMap**
   * Now, select the config map which you have deployed from the drop down.
-  * In Volume Mount path placeholder, append `/etc/app/config`
+  * In Volume Mount path placeholder, append `/etc/app/config/`
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/37.png)
+
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
 
   * **Select Define Raw Key Value Pairs**
   * In key placeholder, append `SPRING_CONFIG_LOCATION`.
-  * In Value placeholder, append `/etc/app/config`.
+  * In Value placeholder, append `/etc/app/config/`.
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/38.png)
 
 * **Now keep the all the fields as default values and move to save the deploy details for the MS.**
 
@@ -134,18 +140,35 @@ Img
 * **Let's deploy the service now to our cluster**
   * **Click on deploy icon.**
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/39.png)
+
 
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
 
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/40.png)
 
-* **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
-
-Img
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/41.png)
 
 * **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/42.png)
+
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+
+* Finally, to access your application, make entries in your `/etc/hosts` file
+```bash
+###BuildPiper-Demo
+52.201.106.91 your-team-name-frontend-app.com
+54.221.232.27 your-team-name-frontend-app.com
+```
+
+![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/43.png)
+
+***I hope everyone, had fun : Happy Learning***
+
+
 
 
 
