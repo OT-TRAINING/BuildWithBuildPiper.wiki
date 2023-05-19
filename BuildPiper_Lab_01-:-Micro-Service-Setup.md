@@ -1,10 +1,12 @@
 # Micro-Service Setup
 
-Let's Begin, Here we gonna setup 2-tier application where one is for `frontend-app` and one is `database`. The code lies in [Repo Link](https://github.com/OT-TRAINING/BuildWithBuildPiper)
+In this workshop the prime motive is to cover the MS's LifeCycle from developers end to the end user sitting in public. For this, we have taken a 2-tier application where one is `frontend-app` and one is `backend-database`. The code lies in [Repo Link](https://github.com/OT-TRAINING/BuildWithBuildPiper)
 
-It means that we will be having 2 MicroService. And for them, we have to build & deploy these services separately and make sure these are connected with each other.
+So in layman terms we will be having 2 MicroService. And for each MS we have to build & deploy them separately and make sure these are connected with each other.
 
-## Database Service for Dev Environment
+# Lets' Begin
+
+# Backend Service for Dev Environment
 
 * **As a first step In our Application Section , We need to go to the Services Section and click on `Create Service` button.**
 
@@ -19,7 +21,7 @@ It means that we will be having 2 MicroService. And for them, we have to build &
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/2-svc.png)
 
-*  **Now Select `Environment` and `User Group Access `that you want to give to the service and click on Save & Continue.**
+*  **Now Select `Environment` and `User Group Access` that you want to give to the service and click on Save & Continue.**
 
    * **Environment: dev**
    * **User Role Group: DEVOPS**
@@ -30,8 +32,7 @@ It means that we will be having 2 MicroService. And for them, we have to build &
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/4-svc.png)
 
-Till, we have define the service details, in next part we will start configuring the Microservice.
-
+Pretty Good Everyone, We have onboarded a Service under the application, now it's time to build and deploy it. Let's move to next part where we gonna configure both build and deploy details of the MicroService.
 
 
 
