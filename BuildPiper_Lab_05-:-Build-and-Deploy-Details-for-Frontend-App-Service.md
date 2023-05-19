@@ -158,12 +158,7 @@
 * **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
 
 
-* Finally, to access your application, make entries in your `/etc/hosts` file
-```bash
-###BuildPiper-Demo
-52.201.106.91 your-team-name-frontend-app.com
-54.221.232.27 your-team-name-frontend-app.com
-```
+* Finally, access your application with your public endpoint URL <your-team-name-frontend-app.com>
 
 ![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/43.png)
 
