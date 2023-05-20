@@ -14,7 +14,7 @@
 * We need to go to the Services Overview Section and click on `Add Service` button.
 
 *  **Choose the Service Name that you want to have and click on Save & Continue.**
-   * **Name of Your Service should be `<your-team-name-frontend-app>`**
+   * **Name of Your Service should be `<your-team-name>-frontend-app`** eg : team1-frontend-app
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/24.png)
 
