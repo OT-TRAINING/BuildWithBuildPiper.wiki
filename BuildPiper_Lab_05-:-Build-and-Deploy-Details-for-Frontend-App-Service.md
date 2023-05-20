@@ -93,7 +93,7 @@
 * Ingress Type: Choosing it as Public as it has to be exposed publically
 * Name : frontend-port
 * Select Ingress : public
-* What is URL : your-team-name-frontend-app.com
+* What is URL : your-team-name-frontend-app.mygurukulam.org
 * What is the Expose Path : /
 * Port: 8080
 * Target Port : 8080
