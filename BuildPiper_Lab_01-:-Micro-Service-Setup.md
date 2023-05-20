@@ -28,7 +28,7 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 *  **Choose the Service Name that you want to have and click on Save & Continue.**
 
 
-   * **Name of Your Service should be `<your-team-name-backend-db>`**
+   * **Name of Your Service should be `<your-team-name>-backend-db`**
 
 ![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/2-svc.png)
 
